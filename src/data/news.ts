@@ -2,6 +2,13 @@ import { profile, type TextPart } from './profile';
 
 export const news: { date: string; parts: TextPart[] }[] = [
   {
+    date: '2026-12',
+    parts: [
+      'Our paper ', { emphasis: 'Distill-ICL' }, ' was accepted to ',
+      { emphasis: 'ICLR 2027' }, '.',
+    ],
+  },
+  {
     date: '2026-10',
     parts: [
       'Received ', { emphasis: 'Second Prize (Oral Presentation)' },
