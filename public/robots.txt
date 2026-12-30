@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://luoyuxuan-000.github.io/sitemap.xml
+Sitemap: https://gugugagaluo.github.io/sitemap.xml

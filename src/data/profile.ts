@@ -11,7 +11,7 @@ export const profile = {
   location: 'Beijing, China',
   email: 'lyx050112@gmail.com',
   scholar: 'https://scholar.google.com/citations?user=atTs9ScAAAAJ',
-  github: 'https://github.com/LuoYuxuan-000',
+  github: 'https://github.com/gugugagaluo',
   orcid: 'https://orcid.org/0009-0008-1719-9454',
   lab,
   advisor,
